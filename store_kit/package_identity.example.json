@@ -1,0 +1,7 @@
+{
+  "_help": "Copy these 3 values from Partner Center > Apps and games > WallShell > Product management > Product identity. Raise version for every new upload (the last number must stay 0).",
+  "identity_name": "PASTE  Package/Identity/Name  HERE",
+  "publisher": "PASTE  Package/Identity/Publisher  HERE  (starts with CN=)",
+  "publisher_display_name": "PASTE  Package/Properties/PublisherDisplayName  HERE",
+  "version": "1.0.0.0"
+}

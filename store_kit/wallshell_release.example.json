@@ -1,0 +1,8 @@
+{
+  "_help": "Shipped inside the Store app. Fill in what you have; empty values simply hide that feature. Never put this file on GitHub (it is in .gitignore).",
+  "support_email": "",
+  "privacy_url": "",
+  "google_client_id": "",
+  "google_client_secret": "",
+  "microsoft_client_id": ""
+}

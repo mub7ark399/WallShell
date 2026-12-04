@@ -1,0 +1,25 @@
+WallShell - Third-party notices
+================================
+WallShell is open source (MIT License, see LICENSE.txt). It includes these components,
+each under its own license:
+
+Python runtime ............ Python Software Foundation License   https://www.python.org/
+PyInstaller bootloader .... GPL-2.0 with bootloader exception   https://pyinstaller.org/
+CustomTkinter ............. MIT                                 https://github.com/TomSchimansky/CustomTkinter
+Pillow .................... MIT-CMU (HPND)                      https://python-pillow.org/
+hijridate ................. MIT                                 https://github.com/dralshehri/hijridate
+NumPy ..................... BSD-3-Clause                        https://numpy.org/
+OpenCV (opencv-python) .... Apache-2.0                          https://opencv.org/
+yt-dlp .................... Unlicense                           https://github.com/yt-dlp/yt-dlp
+PyJWT ..................... MIT                                 https://github.com/jpadilla/pyjwt
+cryptography .............. Apache-2.0 / BSD-3-Clause           https://cryptography.io/
+PyWinRT (optional) ........ MIT                                 https://github.com/pywinrt/pywinrt
+YuNet face model .......... MIT                                 https://github.com/opencv/opencv_zoo
+
+FFmpeg (ffmpeg.exe, ffprobe.exe)
+  Licensed under the GNU Lesser General Public License (LGPL) version 2.1 or later.
+  This is the LGPL build from https://github.com/BtbN/FFmpeg-Builds - unmodified.
+  FFmpeg source code: https://ffmpeg.org/download.html  and  https://github.com/FFmpeg/FFmpeg
+  FFmpeg runs as a separate program; you may replace ffmpeg.exe with your own build.
+  Full license text: FFmpeg_LICENSE.txt in this folder.
+  FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.

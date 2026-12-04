@@ -1,0 +1,116 @@
+WALLSHELL - RELEASE GUIDE (from here to the Microsoft Store)
+=============================================================
+Everything is free. Do the parts in order. Tick each box as you go.
+Files mentioned are in C:\MyWallpaperApp\store_kit  and  C:\MyWallpaperApp\store_listing
+
+
+PART 1 - YOUR ACCOUNTS (about 30 minutes, plus waiting for Microsoft)
+---------------------------------------------------------------------
+[ ] 1. Support e-mail
+       Make a new free e-mail just for the app, e.g. wallshell.support@outlook.com (outlook.com).
+
+[ ] 2. Microsoft Store developer account (free for individuals)
+       a) Go to  https://storedeveloper.microsoft.com  > Get started > Individual.
+       b) Sign in with your Microsoft account and finish the ID check (photo of your ID + selfie).
+          Approval can take from minutes to a few days.
+       c) When approved: Partner Center > Apps and games > + New product > MSIX or PWA app
+          > reserve the name  WallShell   (if taken, try "WallShell Wallpapers").
+       d) Open the product > Product management > Product identity. Copy the 3 values
+          (Package/Identity/Name, Package/Identity/Publisher, PublisherDisplayName) into
+          store_kit\package_identity.json  (open it with Notepad, paste between the quotes, save).
+
+[ ] 3. GitHub (free) - your code + privacy page
+       a) Sign up at https://github.com . Pick your username carefully - it becomes part of the link.
+       b) + (top right) > New repository > name: WallShell > Public > Create.
+       c) Click "uploading an existing file" and drag in EVERYTHING inside
+          C:\MyWallpaperApp\WallShell-GitHub   (this folder is already cleaned: no personal data,
+          no pictures, no passwords). Press "Commit changes".
+          NEVER upload the wallpaper_data folder or wallshell_release.json.
+       d) Repository > Settings > Pages > Source: "Deploy from a branch" > Branch: main, folder: /docs > Save.
+          After 1-2 minutes your pages are live:
+             https://YOUR-NAME.github.io/WallShell/             (home page)
+             https://YOUR-NAME.github.io/WallShell/privacy.html (privacy policy - the Store needs this)
+       e) In README.md (edit on GitHub with the pencil), replace YOUR-GITHUB-NAME with your username.
+
+[ ] 4. Fill in  store_kit\wallshell_release.json  (Notepad):
+          "support_email": "your support e-mail",
+          "privacy_url":   "https://YOUR-NAME.github.io/WallShell/privacy.html",
+       Leave the client IDs empty for now - see Part 5 (optional).
+
+
+PART 2 - BUILD THE PACKAGE (about 15 minutes, mostly waiting)
+-------------------------------------------------------------
+[ ] 5. Double-click  store_kit\Build Store Package.bat
+       It installs what it needs, downloads FFmpeg, builds WallShell.exe and creates:
+          store_kit\output\WallShell_1.0.0.0_x64.msix
+       If it says your Python is too new: run   winget install Python.Python.3.13
+       then delete the store_kit\build folder and double-click the .bat again.
+
+[ ] 6. (Optional) Quick test before uploading
+       Settings > System > For developers > Developer Mode = On,
+       then double-click  store_kit\Test On This PC.bat  and open WallShell from Start.
+       Test pictures, accounts, settings, language. (Videos may still be blocked by Smart App
+       Control until the Store signs the app - that is expected; test them in step 9.)
+       Remove the test copy afterwards: Settings > Apps > Installed apps > WallShell > Uninstall.
+
+
+PART 3 - SUBMIT (about 45 minutes)
+----------------------------------
+[ ] 7. Partner Center > WallShell > Start your submission. Fill each section using
+       store_listing\STORE_LISTING.txt  (copy and paste):
+         • Pricing and availability  (first time: Visibility = Private audience, add your own e-mail)
+         • Properties                (category Personalization, privacy URL, support e-mail)
+         • Age ratings               (answer the questionnaire honestly - guide in the file)
+         • Packages                  (upload store_kit\output\WallShell_1.0.0.0_x64.msix)
+         • Store listings            English + "Manage additional languages" > Arabic;
+                                     upload 4 screenshots (PNG, 1366x768 or larger) and
+                                     store_listing\App_tile_icon_300x300.png
+         • Submission options        paste the runFullTrust reason + Notes for certification
+       Press "Submit to the Store". Review usually takes 1-3 business days (up to 5 or more).
+
+[ ] 8. If Microsoft asks for changes, they e-mail you a report. Send it to me - I'll fix the app,
+       you raise the version in package_identity.json (1.0.1.0), build again and resubmit.
+
+[ ] 9. When approved (private): open the Store link from Partner Center on your PC, install
+       WallShell, and test everything - INCLUDING a video wallpaper. The Store-signed app is
+       trusted by Smart App Control, so the video player should now be allowed to run.
+
+[ ] 10. Go public: Partner Center > Update > Pricing and availability > Visibility = Public audience
+        > Submit. After approval anyone can find WallShell in the Microsoft Store.
+
+
+PART 4 - EVERY UPDATE AFTER THAT
+--------------------------------
+  1. Get the new wallpaper_calendar.py into C:\MyWallpaperApp
+  2. Raise the version in package_identity.json (1.0.1.0, 1.0.2.0 ... last number always 0)
+  3. Double-click Build Store Package.bat
+  4. Partner Center > WallShell > Update > Packages > upload the new .msix > Submit
+  5. Also upload the new wallpaper_calendar.py to GitHub (open source)
+
+
+PART 5 - OPTIONAL SIGN-IN SETUP (do it now or in a later update)
+----------------------------------------------------------------
+Without these, everything works except the "Link Google / Microsoft account" recovery buttons.
+
+Google (free, no billing needed):
+  1. https://console.cloud.google.com > create project "WallShell".
+  2. APIs & Services > OAuth consent screen (Google Auth Platform) > External >
+     App name WallShell, support e-mail, privacy URL, home page URL > scopes: openid, email, profile.
+  3. Clients > Create client > Application type: Desktop app > name WallShell > Create.
+  4. Copy the Client ID and Client secret into wallshell_release.json
+     ("google_client_id", "google_client_secret"). For desktop apps Google says this "secret" is
+     not really secret, but still keep the file off GitHub.
+  5. Audience / Publishing status > Publish app (basic sign-in scopes don't need Google review).
+
+Microsoft (free; Azure may ask for a card only to verify you - you can skip Microsoft):
+  1. https://entra.microsoft.com > App registrations > New registration > name WallShell >
+     "Accounts in any organizational directory and personal Microsoft accounts".
+  2. Redirect URI: platform "Public client/native (mobile & desktop)" >  http://localhost  > Register.
+  3. Copy "Application (client) ID" into wallshell_release.json ("microsoft_client_id").
+
+Then build again (step 5) and upload the new package as an update.
+
+"Sign in with ChatGPT":
+  OpenAI offers this sign-in to open-source apps. Once WallShell is public on GitHub (step 3) it
+  qualifies as open source. If OpenAI's page ever refuses the sign-in, users can still connect with
+  OpenRouter, Ollama or their own key - the app explains this in "Connect AI".

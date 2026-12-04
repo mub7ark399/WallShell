@@ -1,0 +1,98 @@
+WALLSHELL - TERMS OF USE AND PRIVACY POLICY
+Version 5 · Last updated: December 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TERMS OF USE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. What WallShell is
+WallShell changes your Windows desktop wallpaper (pictures and videos) by date and time, and includes
+optional tools to improve pictures and videos and an optional AI Assistant.
+
+2. Your content
+You are responsible for the pictures, videos and links you use. Only use content you own or have the
+right to use. Downloading from websites must follow those websites' rules.
+
+3. AI features need your own AI account
+The AI Assistant is optional. To use it, you must sign in to your OWN account with the AI service
+(for example ChatGPT, or OpenRouter for Claude, Gemini and other models). You sign in on that service's
+own page, using any sign-in it offers, such as your Google or Microsoft account. Signing in links that
+AI account to WallShell on your PC only, and you can unlink it at any time with “Disconnect AI”.
+AI answers are generated automatically and can be wrong, incomplete or unsuitable. Check important
+results yourself. Use the 🚩 Report button to report inappropriate AI content.
+
+4. Third-party services
+AI services (such as OpenAI/ChatGPT, OpenRouter, Google Gemini, Anthropic Claude) and tools (FFmpeg,
+Lively, Real-ESRGAN) are provided by others under their own terms. Your use of them is between you and
+them, and any costs they charge are yours.
+
+5. No warranty
+WallShell is provided "as is", without warranty of any kind. To the extent allowed by law, the
+developer is not liable for any loss or damage from using it. Changing desktop wallpapers and running
+video wallpapers uses some computer resources.
+
+6. Changes to this agreement
+The developer may change these Terms of Use and this Privacy Policy at any time. When they change,
+WallShell shows you the new version and asks you to accept it before you continue using the app.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PRIVACY POLICY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+A. Your information is private and only for you
+Everything you put in WallShell - your wallpaper list, settings, pictures, videos, sign-ins and the
+activity log - stays on your own computer and is used only by you, for your own wallpapers.
+The developer does not collect, see, store, sell or share any of your information.
+
+B. No tracking
+WallShell has no advertising, no analytics and no tracking. The developer does not receive data about
+you or how you use the app.
+
+C. AI Assistant (only if you turn it on)
+When you use the AI Assistant, WallShell sends this to the AI service you chose:
+  • what you type in the Assistant, and the recent conversation
+  • your wallpaper list (names, dates, times, file names) and settings
+  • the names and sizes of your pictures/videos, today's date and your screen size
+
+WallShell does NOT send your pictures or videos themselves, your files' contents,
+passwords, or anything from other apps. The AI service handles this data under its
+own privacy policy. You can disconnect at any time in “Connect AI”.
+
+AI redraw (only if you use it): with "My AI account", the one picture you choose and the look
+you picked are sent to OpenRouter and the image model you chose, billed to your own account.
+You are asked before the first time. With "On this PC", nothing leaves your computer.
+
+D. Your AI account sign-in
+When you sign in to your AI account, only a secure sign-in token is saved on your PC, encrypted with
+your Windows account (Windows DPAPI). Your password - including your Google or Microsoft password - is
+never seen or stored by WallShell, because you sign in on the AI service's own website. The token is
+used only to send YOUR Assistant requests to YOUR AI account.
+
+E. WallShell accounts (optional, stored only on this PC)
+A WallShell account keeps your name, e-mail, date of birth and settings on your own computer, so
+several people can share one PC. WallShell has no online account server: nothing is uploaded.
+Your password and the answers to your security questions are never stored as text - only as
+salted, one-way hashes. If you link a Google or Microsoft account for recovery, you sign in on
+Google's or Microsoft's own page, and WallShell keeps only that account's ID and e-mail on your PC
+to recognise you later. It does not get your Google or Microsoft password or any other data.
+
+F. Internet use
+WallShell connects to the internet only when you: use the AI Assistant, add a file "From link",
+sign in to an AI service, or link a Google/Microsoft account. Picture and video improvements run on
+your own computer.
+
+G. Deleting your data
+Use “Disconnect AI” to remove AI sign-ins, keys and consent, and Settings > Account to delete your
+WallShell account. Uninstalling WallShell removes everything it stored on your PC.
+
+H. Your data and responsibility
+WallShell stores your information only on your own device and does not send it to us. You are
+responsible for the security of your device, your Windows account and your backups. AI services
+you choose to connect are operated by other companies under their own terms and privacy policies.
+WallShell is provided "as is", and to the maximum extent permitted by law, the developer is not
+liable for loss of data or damages arising from use of the app.
+
+I. Children
+WallShell is a general-audience utility and does not knowingly collect information from anyone.
+Nothing you enter leaves your PC except as described in section C.
+
+J. Contact
+See the WallShell page in the Microsoft Store for the developer's contact details.
